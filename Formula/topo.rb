@@ -1,7 +1,7 @@
 class Topo < Formula
   desc "Compose, parameterize, and deploy containerized examples for Arm hardware"
   homepage "https://github.com/arm/topo"
-  version "14.4.1"
+  version "14.5.0"
   license "Apache-2.0"
 
   head "https://github.com/arm/topo.git", branch: "main"
@@ -9,20 +9,20 @@ class Topo < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://artifacts.tools.arm.com/topo/v#{version}/macos/topo_darwin_arm64.tar.gz"
-      sha256 "3aa7f4b427056651821c9e5e0509972f8c0a648dedb570f24f85ba37e5a4f276"
+      sha256 "e2e3636e5ca5f78bf968fcc05d27b920da78c6a4edc31abc12ea1c28ac324093"
     else
       url "https://artifacts.tools.arm.com/topo/v#{version}/macos/topo_darwin_amd64.tar.gz"
-      sha256 "f6af029149819357a5a08a83c956e4098bd6a5ea005747bede359a0c56020528"
+      sha256 "0f10c33c88ff5b47ff3d8c382b7a10f624040fde9669024a656851d6630e81dd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://artifacts.tools.arm.com/topo/v#{version}/linux/topo_linux_arm64.tar.gz"
-      sha256 "20b47ecedffd7a9248d74a82a8ff0d83da6f6ba8004115b992b17e3d646f022c"
+      sha256 "44a33eeafc07748c7567cdf247669b95e32bb0c53116357a26fce12e75ecb969"
     else
       url "https://artifacts.tools.arm.com/topo/v#{version}/linux/topo_linux_amd64.tar.gz"
-      sha256 "0bece14e804c2aa0cb7d272369c7519d91716ac1f6c0567a72d8eed30d91616b"
+      sha256 "cf1cbae3230cd22691cb14e35f2baa30993eb1f5ef9d3ad506fa117154906006"
     end
   end
 
